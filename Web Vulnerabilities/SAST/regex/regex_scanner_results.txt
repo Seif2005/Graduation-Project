@@ -1,0 +1,335 @@
+[*] Starting scan in: D:\Programming\Script Trial\juice-shop
+------------------------------------------------------------
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\dbSchemaChallenge_3.ts
+    Line 11: models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\dbSchemaChallenge_3.ts
+    Line 11: models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\loginAdminChallenge_1.ts
+    Line 18: models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\loginAdminChallenge_1.ts
+    Line 18: models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\loginAdminChallenge_2.ts
+    Line 15: models.sequelize.query(`SELECT * FROM Users WHERE email = $1 AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\loginAdminChallenge_2.ts
+    Line 15: models.sequelize.query(`SELECT * FROM Users WHERE email = $1 AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\loginBenderChallenge_1.ts
+    Line 18: models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\loginBenderChallenge_1.ts
+    Line 18: models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\loginBenderChallenge_3.ts
+    Line 15: models.sequelize.query(`SELECT * FROM Users WHERE email = :mail AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\loginBenderChallenge_3.ts
+    Line 15: models.sequelize.query(`SELECT * FROM Users WHERE email = :mail AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`,
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\loginBenderChallenge_4.ts
+    Line 15: models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: false })
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\loginBenderChallenge_4.ts
+    Line 15: models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: false })
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\loginJimChallenge_2.ts
+    Line 15: models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: false })
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\loginJimChallenge_2.ts
+    Line 15: models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: false })
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\loginJimChallenge_4.ts
+    Line 18: models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\loginJimChallenge_4.ts
+    Line 18: models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: models.User, plain: true })
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\restfulXssChallenge_3.ts
+    Line 48: tableData[i].description = this.sanitizer.bypassSecurityTrustHtml(tableData[i].description)
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\unionSqlInjectionChallenge_1.ts
+    Line 6: models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\unionSqlInjectionChallenge_1.ts
+    Line 6: models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\unionSqlInjectionChallenge_3.ts
+    Line 10: models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\data\static\codefixes\unionSqlInjectionChallenge_3.ts
+    Line 10: models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`)
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\about\about.component.ts
+    Line 119: feedbacks[i].comment = this.sanitizer.bypassSecurityTrustHtml(
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\administration\administration.component.ts
+    Line 60: user.email = this.sanitizer.bypassSecurityTrustHtml(`<span class="${this.doesUserHaveAnActiveSession(user) ? 'confirmation' : 'error'}">${user.email}</span>`)
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\administration\administration.component.ts
+    Line 78: feedback.comment = this.sanitizer.bypassSecurityTrustHtml(feedback.comment)
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\data-export\data-export.component.ts
+    Line 57: this.captcha = this.sanitizer.bypassSecurityTrustHtml(data.image)
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\data-export\data-export.component.ts
+    Line 71: window.open('', '_blank', 'width=500')?.document.write(this.userData)
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\last-login-ip\last-login-ip.component.spec.ts
+    Line 21: sanitizer = jasmine.createSpyObj('DomSanitizer', ['bypassSecurityTrustHtml', 'sanitize'])
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\last-login-ip\last-login-ip.component.spec.ts
+    Line 22: sanitizer.bypassSecurityTrustHtml.and.callFake((args: any) => args)
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\last-login-ip\last-login-ip.component.spec.ts
+    Line 63: expect(sanitizer.bypassSecurityTrustHtml).toHaveBeenCalledWith('<small>1.2.3.4</small>')
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\last-login-ip\last-login-ip.component.spec.ts
+    Line 69: expect(sanitizer.bypassSecurityTrustHtml).not.toHaveBeenCalled()
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\last-login-ip\last-login-ip.component.ts
+    Line 39: this.lastLoginIp = this.sanitizer.bypassSecurityTrustHtml(`<small>${payload.data.lastLoginIp}</small>`)
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\score-board\score-board.component.ts
+    Line 86: description: this.sanitizer.bypassSecurityTrustHtml(challenge.description as string)
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\search-result\search-result.component.spec.ts
+    Line 87: sanitizer = jasmine.createSpyObj('DomSanitizer', ['bypassSecurityTrustHtml', 'sanitize'])
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\search-result\search-result.component.spec.ts
+    Line 88: sanitizer.bypassSecurityTrustHtml.and.returnValue(of({}))
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\search-result\search-result.component.spec.ts
+    Line 141: expect(sanitizer.bypassSecurityTrustHtml).toHaveBeenCalledWith('<script>alert("XSS")</script>')
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\search-result\search-result.component.spec.ts
+    Line 191: expect(sanitizer.bypassSecurityTrustHtml).toHaveBeenCalledWith('<script>scripttag</script>')
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\search-result\search-result.component.ts
+    Line 132: tableData[i].description = this.sanitizer.bypassSecurityTrustHtml(tableData[i].description) // vuln-code-snippet vuln-line restfulXssChallenge
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\search-result\search-result.component.ts
+    Line 170: this.searchValue = this.sanitizer.bypassSecurityTrustHtml(queryParam) // vuln-code-snippet vuln-line localXssChallenge xssBonusChallenge
+
+[!] Server-Side Request Forgery (SSRF) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\Services\security-question.service.ts
+    Line 25: return this.http.get(this.hostServer + '/' + 'rest/user/security-question?email=' + email).pipe(
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\track-result\track-result.component.spec.ts
+    Line 27: sanitizer = jasmine.createSpyObj('DomSanitizer', ['bypassSecurityTrustHtml', 'sanitize'])
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\track-result\track-result.component.spec.ts
+    Line 28: sanitizer.bypassSecurityTrustHtml.and.callFake((args: any) => args)
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\track-result\track-result.component.spec.ts
+    Line 62: expect(sanitizer.bypassSecurityTrustHtml).toHaveBeenCalledWith('<code><a src="link">Link</a></code>')
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\app\track-result\track-result.component.ts
+    Line 48: this.results.orderNo = this.sanitizer.bypassSecurityTrustHtml(`<code>${results.data[0].orderId}</code>`)
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\assets\private\three.js
+    Line 11354: e.innerHTML = "Loading ...";
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\assets\private\three.js
+    Line 11375: this.statusDomElement.innerHTML = message;
+
+[!] Server-Side Request Forgery (SSRF) POTENTIAL MATCH
+    File: juice-shop\frontend\src\assets\private\three.js
+    Line 11822: request.open( 'GET', url, true );
+
+[!] Server-Side Request Forgery (SSRF) POTENTIAL MATCH
+    File: juice-shop\frontend\src\assets\private\three.js
+    Line 27912: request.open( 'GET', url, true );
+
+[!] Server-Side Request Forgery (SSRF) POTENTIAL MATCH
+    File: juice-shop\frontend\src\assets\private\three.js
+    Line 28021: request.open( 'GET', url, true );
+
+[!] Server-Side Request Forgery (SSRF) POTENTIAL MATCH
+    File: juice-shop\frontend\src\assets\private\three.js
+    Line 28068: request.open( 'GET', url, true );
+
+[!] Server-Side Request Forgery (SSRF) POTENTIAL MATCH
+    File: juice-shop\frontend\src\assets\private\three.js
+    Line 28139: request.open( 'GET', url, true );
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\hacking-instructor\index.ts
+    Line 126: textBox.innerHTML = snarkdown(hint.text)
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\hacking-instructor\index.ts
+    Line 142: cancelButton.innerHTML = '<div>&times;</div>'
+
+[!] Cross-Site Scripting (XSS) POTENTIAL MATCH
+    File: juice-shop\frontend\src\hacking-instructor\helpers\helpers.ts
+    Line 138: if (element && element.innerHTML === value) {
+
+[!] Insecure Direct Object Reference (IDOR) POTENTIAL MATCH
+    File: juice-shop\routes\address.ts
+    Line 11: const addresses = await AddressModel.findAll({ where: { UserId: req.body.UserId } })
+
+[!] Insecure Direct Object Reference (IDOR) POTENTIAL MATCH
+    File: juice-shop\routes\address.ts
+    Line 18: const address = await AddressModel.findOne({ where: { id: req.params.id, UserId: req.body.UserId } })
+
+[!] Insecure Direct Object Reference (IDOR) POTENTIAL MATCH
+    File: juice-shop\routes\address.ts
+    Line 29: const address = await AddressModel.destroy({ where: { id: req.params.id, UserId: req.body.UserId } })
+
+[!] Insecure Direct Object Reference (IDOR) POTENTIAL MATCH
+    File: juice-shop\routes\basketItems.ts
+    Line 68: const item = await BasketItemModel.findOne({ where: { id: req.params.id } })
+
+[!] Insecure Direct Object Reference (IDOR) POTENTIAL MATCH
+    File: juice-shop\routes\captcha.ts
+    Line 37: const captcha = await CaptchaModel.findOne({ where: { captchaId: req.body.captchaId } })
+
+[!] Insecure Direct Object Reference (IDOR) POTENTIAL MATCH
+    File: juice-shop\routes\dataExport.ts
+    Line 26: memories = await MemoryModel.findAll({ where: { UserId: req.body.UserId } })
+
+[!] Insecure Direct Object Reference (IDOR) POTENTIAL MATCH
+    File: juice-shop\routes\delivery.ts
+    Line 34: const method = await DeliveryModel.findOne({ where: { id: req.params.id } })
+
+[!] Insecure Direct Object Reference (IDOR) POTENTIAL MATCH
+    File: juice-shop\routes\deluxe.ts
+    Line 19: const user = await UserModel.findOne({ where: { id: req.body.UserId, role: security.roles.customer } })
+
+[!] Insecure Direct Object Reference (IDOR) POTENTIAL MATCH
+    File: juice-shop\routes\deluxe.ts
+    Line 25: const wallet = await WalletModel.findOne({ where: { UserId: req.body.UserId } })
+
+[!] Insecure Direct Object Reference (IDOR) POTENTIAL MATCH
+    File: juice-shop\routes\deluxe.ts
+    Line 35: const card = await CardModel.findOne({ where: { id: req.body.paymentId, UserId: req.body.UserId } })
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\routes\login.ts
+    Line 34: models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: UserModel, plain: true }) // vuln-code-snippet vuln-line loginAdminChallenge loginBenderChallenge loginJimChallenge
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\routes\login.ts
+    Line 34: models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model: UserModel, plain: true }) // vuln-code-snippet vuln-line loginAdminChallenge loginBenderChallenge loginJimChallenge
+
+[!] Insecure Direct Object Reference (IDOR) POTENTIAL MATCH
+    File: juice-shop\routes\order.ts
+    Line 119: const deliveryMethodFromModel = await DeliveryModel.findOne({ where: { id: req.body.orderDetails.deliveryMethodId } })
+
+[!] Insecure Direct Object Reference (IDOR) POTENTIAL MATCH
+    File: juice-shop\routes\order.ts
+    Line 142: const wallet = await WalletModel.findOne({ where: { UserId: req.body.UserId } })
+
+[!] Buffer Overflow POTENTIAL MATCH
+    File: juice-shop\routes\order.ts
+    Line 188: const couponData = Buffer.from(req.body.couponData, 'base64').toString().split('-')
+
+[!] Insecure Direct Object Reference (IDOR) POTENTIAL MATCH
+    File: juice-shop\routes\payment.ts
+    Line 21: const cards = await CardModel.findAll({ where: { UserId: req.body.UserId } })
+
+[!] Insecure Direct Object Reference (IDOR) POTENTIAL MATCH
+    File: juice-shop\routes\payment.ts
+    Line 41: const card = await CardModel.findOne({ where: { id: req.params.id, UserId: req.body.UserId } })
+
+[!] Insecure Direct Object Reference (IDOR) POTENTIAL MATCH
+    File: juice-shop\routes\payment.ts
+    Line 70: const card = await CardModel.destroy({ where: { id: req.params.id, UserId: req.body.UserId } })
+
+[!] Server-Side Request Forgery (SSRF) POTENTIAL MATCH
+    File: juice-shop\routes\profileImageUrlUpload.ts
+    Line 24: const response = await fetch(url)
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\routes\search.ts
+    Line 23: models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`) // vuln-code-snippet vuln-line unionSqlInjectionChallenge dbSchemaChallenge
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\routes\search.ts
+    Line 23: models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`) // vuln-code-snippet vuln-line unionSqlInjectionChallenge dbSchemaChallenge
+
+[!] SQL Injection (SQLi) POTENTIAL MATCH
+    File: juice-shop\routes\search.ts
+    Line 47: void models.sequelize.query('SELECT sql FROM sqlite_master').then(([data]: any) => {
+
+[!] Insecure Direct Object Reference (IDOR) POTENTIAL MATCH
+    File: juice-shop\routes\wallet.ts
+    Line 12: const wallet = await WalletModel.findOne({ where: { UserId: req.body.UserId } })
+
+[!] Insecure Direct Object Reference (IDOR) POTENTIAL MATCH
+    File: juice-shop\routes\wallet.ts
+    Line 24: const card = cardId ? await CardModel.findOne({ where: { id: cardId, UserId: req.body.UserId } }) : null
+
+[!] Server-Side Request Forgery (SSRF) POTENTIAL MATCH
+    File: juice-shop\test\api\fileServingSpec.ts
+    Line 134: return frisby.fetch(URL + '/encryptionkeys/%2fetc%2fos-release%2500.md', {}, { urlEncode: false })
+
+[!] Server-Side Request Forgery (SSRF) POTENTIAL MATCH
+    File: juice-shop\test\api\ftpFolderSpec.ts
+    Line 122: return frisby.fetch(URL + '/ftp/%2fetc%2fos-release%2500.md', {}, { urlEncode: false })
+
+[!] Server-Side Request Forgery (SSRF) POTENTIAL MATCH
+    File: juice-shop\test\cypress\e2e\directAccess.spec.ts
+    Line 69: cy.request('/.well-known/security.txt')
+
+[!] Server-Side Request Forgery (SSRF) POTENTIAL MATCH
+    File: juice-shop\test\cypress\e2e\restApi.spec.ts
+    Line 112: cy.request({ url: '/rest/saveLoginIp', failOnStatusCode: false }).then(
+
+------------------------------------------------------------
+[+] Scan Complete. Total potential issues flagged: 81
+
+[+] Breakdown by Category:
+    - SQL Injection (SQLi): 25
+    - Cross-Site Scripting (XSS): 27
+    - Insecure Direct Object Reference (IDOR): 17
+    - Server-Side Request Forgery (SSRF): 11
+    - Buffer Overflow: 1

